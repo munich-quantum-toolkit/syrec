@@ -15,7 +15,6 @@ See README.md or go to https://github.com/munich-quantum-toolkit/syrec for more 
 from __future__ import annotations
 
 import sys
-from importlib.metadata import version
 
 # On Windows, add MQT Core's DLL directory to the search path.
 if sys.platform == "win32":  # ruff:ignore[non-empty-init-module] This is actually required on Windows
@@ -46,8 +45,6 @@ from .pysyrec import (
     simple_simulation,
 )
 
-__version__ = version("mqt-syrec")
-
 __all__ = [
     "AnnotatableQuantumComputation",
     "ConfigurableOptions",
@@ -59,7 +56,6 @@ __all__ = [
     "QubitInliningStackEntry",
     "QubitLabelType",
     "Statistics",
-    "__version__",
     "cost_aware_synthesis",
     "line_aware_synthesis",
     "simple_simulation",
