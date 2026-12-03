@@ -35,9 +35,9 @@ It is part of the [_Munich Quantum Toolkit (MQT)_](https://mqt.readthedocs.io).
 
 - **Automatic synthesis of reversible circuits from high-level HDL**: Accepts
   any HDL description following the
-  [SyReC grammar and syntax](https://mqt.readthedocs.io/projects/syrec/en/stable/syrec_language_semantics.html),
+  [SyReC grammar and syntax](https://mqt.readthedocs.io/projects/syrec/stable/syrec_language_semantics.html),
   enabling rapid prototyping and design of reversible logic.
-- **[Two complementary synthesis schemes](https://mqt.readthedocs.io/projects/syrec/en/stable/description_and_features.html)**:
+- **[Two complementary synthesis schemes](https://mqt.readthedocs.io/projects/syrec/stable/description_and_features.html)**:
   Choose between cost-aware synthesis (minimizing gate cost) and line-aware
   synthesis (minimizing circuit lines), each with distinct trade-offs for
   resource optimization.
@@ -49,7 +49,7 @@ It is part of the [_Munich Quantum Toolkit (MQT)_](https://mqt.readthedocs.io).
 - **Comprehensive SyReC language support**: Implements the full SyReC language,
   including modules, parameterized bitwidths, multi-dimensional variables, and
   advanced assignment semantics
-  ([language reference](https://mqt.readthedocs.io/projects/syrec/en/stable/syrec_language_semantics.html)).
+  ([language reference](https://mqt.readthedocs.io/projects/syrec/stable/syrec_language_semantics.html)).
 - **Python API and C++ core**: High-performance C++ backend with Python bindings
   for integration into research and teaching workflows.
 - **Cross-platform and easy to install**: Prebuilt Python wheels for Linux,
@@ -98,7 +98,7 @@ To support this endeavor, please consider:
   requests
 - Citing the MQT in your publications (see [Cite This](#cite-this))
 - Citing our research in your publications (see
-  [References](https://mqt.readthedocs.io/projects/syrec/en/stable/references.html))
+  [References](https://mqt.readthedocs.io/projects/syrec/stable/references.html))
 - Using the MQT in research and teaching, and sharing feedback and use cases
 - Sponsoring us on GitHub: <https://github.com/sponsors/munich-quantum-toolkit>
 
