@@ -4,12 +4,14 @@ requires = [
   "mqt-core~=3.12.0",
   "nanobind~=3.1.0",
   "scikit-build-core>=1.1",
-  "vcs-versioning>=2.3",
 ]
 
 
 [project]
 name = "mqt-syrec"
+version = "2.1.1.dev0"
+import-names = [ "mqt.syrec" ]
+import-namespaces = [ "mqt" ]
 description = "MQT SyReC Synthesizer: A Tool for HDL-based Synthesis of Reversible Circuits"
 readme = "README.md"
 keywords = [ "design-automation", "MQT", "reversible-computing", "synthesis" ]
@@ -37,7 +39,6 @@ classifiers = [
   "Topic :: Scientific/Engineering :: Quantum Computing",
   "Typing :: Typed",
 ]
-dynamic = [ "import-names", "import-namespaces", "version" ]
 dependencies = [
   "ijson>=3.4",
   "mqt-core~=3.12.0",
@@ -68,12 +69,11 @@ syrec-editor = "mqt.syrec.syrec_editor:main"
 dev = [
   { include-group = "build" },
   { include-group = "test" },
-  "nox>=2025.11.12",
+  "mqt-nox~=1.0.2",
 ]
 test = [
   "pytest>=9.0.1",
   "pytest-cov>=7.1",
-  "pytest-sugar>=1.1.1",
   "pytest-xdist>=3.8",
 ]
 docs = [
@@ -94,7 +94,6 @@ build = [
   "mqt-core~=3.12.0",
   "nanobind~=3.1.0",
   "scikit-build-core>=1.1",
-  "vcs-versioning>=2.3",
 ]
 
 
@@ -125,7 +124,6 @@ ENABLE_IPO = "ON"
 version = ">=1.10"
 
 [tool.scikit-build.sdist]
-include = [ "python/mqt/syrec/_version.py" ]
 exclude = [
   "**/.github",
   "**/doc",
@@ -162,7 +160,7 @@ wheel.py-api = "cp315t"
 required-version = ">=0.13.4"
 cache-keys = [
   { file = "pyproject.toml" },
-  { git = { commit = true, tags = true } },
+  { git = { commit = true } },
   { file = "bindings/**/*.cpp" },
 ]
 
@@ -300,7 +298,6 @@ PC170 = "We do not use rST files anymore"
 
 
 [tool.check-sdist]
-sdist-only = [ "python/mqt/syrec/_version.py" ]
 git-only = [
   "docs/*",
   "extern/*",
@@ -351,8 +348,6 @@ strict = true
 testpaths = [ "test/python" ]
 
 
-[tool.coverage]
-
 [tool.coverage.run]
 source = [ "mqt.syrec" ]
 parallel = true
@@ -362,6 +357,7 @@ disable_warnings = [
 core = "sysmon"
 
 [tool.coverage.report]
+precision = 1
 exclude_also = [
   "@overload",                 # Overloads are only for static typing
   '\.\.\.',
@@ -370,11 +366,5 @@ exclude_also = [
   "raise AssertionError",
   "raise NotImplementedError"
 ]
-
-
-[[tool.dynamic-metadata]]
-provider = "vcs_versioning"
-
-
-[tool.vcs-versioning]
-write_to = "python/mqt/syrec/_version.py"
+skip_empty = true
+show_missing = true
