@@ -72,11 +72,11 @@ intersphinx_mapping = {
     "python": ("https://docs.python.org/3", None),
     "typing_extensions": ("https://typing-extensions.readthedocs.io/en/latest/", None),
     "qiskit": ("https://qiskit.org/documentation/", None),
-    "mqt": ("https://mqt.readthedocs.io/en/stable/", None),
-    "core": ("https://mqt.readthedocs.io/projects/core/en/stable/", None),
-    "ddsim": ("https://mqt.readthedocs.io/projects/ddsim/en/stable/", None),
-    "qcec": ("https://mqt.readthedocs.io/projects/qcec/en/stable/", None),
-    "qmap": ("https://mqt.readthedocs.io/projects/qmap/en/stable/", None),
+    "mqt": ("https://mqt.readthedocs.io/stable/", None),
+    "core": ("https://mqt.readthedocs.io/projects/core/stable/", None),
+    "ddsim": ("https://mqt.readthedocs.io/projects/ddsim/stable/", None),
+    "qcec": ("https://mqt.readthedocs.io/projects/qcec/stable/", None),
+    "qmap": ("https://mqt.readthedocs.io/projects/qmap/stable/", None),
 }
 
 myst_enable_extensions = [

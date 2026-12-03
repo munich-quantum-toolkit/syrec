@@ -29,7 +29,6 @@ if sys.platform == "win32":  # ruff:ignore[non-empty-init-module] This is actual
     _dll_patch()
     del _dll_patch
 
-from ._version import version as __version__
 from .pysyrec import (
     AnnotatableQuantumComputation,
     ConfigurableOptions,
@@ -57,7 +56,6 @@ __all__ = [
     "QubitInliningStackEntry",
     "QubitLabelType",
     "Statistics",
-    "__version__",
     "cost_aware_synthesis",
     "line_aware_synthesis",
     "simple_simulation",
