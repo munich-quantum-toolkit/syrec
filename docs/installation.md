@@ -75,7 +75,7 @@ downloaded and installed.
 Verify the installation:
 
 ```console
-python -c "import mqt.syrec; print(mqt.syrec.__version__)"
+python -c "from importlib.metadata import version; print(version('mqt.syrec'))"
 ```
 
 This prints the installed package version.
