@@ -65,7 +65,7 @@ class LineEditWithDynamicWidth(QtWidgets.QLineEdit):
 
     # Make the widget greedy: whenever the layout offers more
     # than the nominal width, grab it.
-    def sizeHint(self) -> QtCore.QSize:  # ruff:ignore[invalid-function-name]
+    def sizeHint(self) -> QtCore.QSize:  # ruff:ignore[non-lowercase-function-name]
         sh = super().sizeHint()
         fm = QtGui.QFontMetrics(self.font())
         nominal = fm.boundingRect("W" * self._expected_max_num_characters).width()
@@ -73,7 +73,7 @@ class LineEditWithDynamicWidth(QtWidgets.QLineEdit):
         preferred = max(nominal, self.width())
         return QtCore.QSize(preferred, sh.height())
 
-    def focusOutEvent(self, a0: QtGui.QFocusEvent | None) -> None:  # ruff:ignore[invalid-function-name]
+    def focusOutEvent(self, a0: QtGui.QFocusEvent | None) -> None:  # ruff:ignore[non-lowercase-function-name]
         super().focusOutEvent(a0)
         self.focusOut.emit()
 

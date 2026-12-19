@@ -236,7 +236,13 @@ module main(inout a(4))
   rof
 ```
 
-The parser will not report an overlap in the assignment due to the index of the accessed bit in the _VariableAccess_ on the right-hand side of the assignment not evaluating to a constant at compile time. However, the first iteration of the loop will generate an assignment of the form (_a.0 += (a.0 + 2)_) which cannot be reversed. We recommend also implementing overlap checks in any component using the generated IR representation of the SyReC program that could evaluate the value range of loop variables, e.g. in the logic synthesis process.
+The parser will not report an overlap in the assignment due to the index of the
+accessed bit in the _VariableAccess_ on the right-hand side of the assignment
+not evaluating to a constant at compile time. However, the first iteration of
+the loop will generate an assignment of the form (_a.0 += (a.0 + 2)_) which
+cannot be reversed. We recommend also implementing overlap checks in any
+component using the generated IR representation of the SyReC program that could
+evaluate the value range of loop variables, e.g. in the logic synthesis process.
 
 ````
 
@@ -299,7 +305,10 @@ The parser will not report an overlap in the assignment due to the index of the 
     call recIncrToTwo(a)
   ```
 
-  The guard condition might evaluate to false after two calls of the module _recIncrToTwo_ were inlined but the statements of the true-branch of the _IfStatement_ still need to be synthesized thus resulting in an infinite recursion.
+  The guard condition might evaluate to false after two calls of the module
+  _recIncrToTwo_ were inlined but the statements of the true-branch of the
+  _IfStatement_ still need to be synthesized thus resulting in an infinite
+  recursion.
 
   ````
 
