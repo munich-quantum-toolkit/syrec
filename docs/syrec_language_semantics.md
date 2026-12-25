@@ -205,7 +205,7 @@ of the language:
   The reversibility of the assignment depends on whether the expression in the
   dimension access on the right-hand side of the assignment can be synthesized
   without leading to an assignment in which a qubit is assigned to itself (i.e.
-  _a[0].1 += a[0].1_). Thus, the user must specify via the
+  `a[0].1 += a[0].1`). Thus, the user must specify via the
   {doc}`parser configuration <library/ConfigurableOptions>` whether an
   overlapping access on the assigned to variable parts is allowed in a dimension
   access. By default, such an access is assumed to be not allowed. The same
@@ -223,7 +223,7 @@ of the language:
 
 The overlap checks in many cases require that the checked indices evaluate to
 constant values at compile time (with the value of loop variables not being
-evaluated [except for loops performing a single iteration]) while in all other
+evaluated \[except for loops performing a single iteration\]) while in all other
 cases either no or a potential overlap is reported. Additionally, the parser
 will only report overlaps detected at compile time thus no overlap being
 reported does not indicate the absence of an overlap, as the following example
@@ -590,7 +590,7 @@ evaluate the value range of loop variables, e.g. in the logic synthesis process.
 
   While the right-hand side expression of the assignment is simplified to the
   integer constant _0_, the semantic error causes by the out-of-range index
-  access in the _VariableAccess_ _a[2]_ is still reported.
+  access in the _VariableAccess_ `a[2]` is still reported.
   - All operands of an expression must have the same bitwidth (excluding
     constant integers which are truncated to the expected bitwidth using the
     {doc}`configured truncation operation <library/ConfigurableOptions>`), with
