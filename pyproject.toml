@@ -164,6 +164,9 @@ cache-keys = [
   { file = "bindings/**/*.cpp" },
 ]
 
+[tool.uv.dependency-groups]
+docs = { requires-python = ">=3.14" }
+
 [tool.uv.sources]
 mqt-syrec = { workspace = true }
 
