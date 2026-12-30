@@ -671,7 +671,7 @@ class CodeEditor(QtWidgets.QPlainTextEdit):
         if not self.isReadOnly():
             selection = QtWidgets.QTextEdit.ExtraSelection()
 
-            line_color = QtGui.QColorConstants.Yellow.lighter(160)
+            line_color = QtGui.QColorConstants.Yellow.lighter(160)  # ty: ignore[missing-union-attribute]
 
             selection.format.setBackground(line_color)
             selection.format.setProperty(QtGui.QTextFormat.Property.FullWidthSelection, True)
